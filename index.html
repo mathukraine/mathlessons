@@ -579,7 +579,7 @@ function stats(){
       else if(pops%7==0)toast('🫧 Лопнуто '+pops+' символів! Чудова реакція.')}
     else{spark(e.clientX,e.clientY,null,10);B.push({ring:1,x:e.clientX,y:e.clientY,l:1,c:'#2B4EFF'})}});
   function frame(now){
-    requestAnimationFrame(frame);if(document.hidden)return;const dt=Math.min(40,now-last)/16.7;last=now;
+    // requestAnimationFrame(frame);if(document.hidden)return;const dt=Math.min(40,now-last)/16.7;last=now;
     const calm=scr()=='prac',al=calm?.0:1;c.style.opacity=calm?.28:1;
     x.clearRect(0,0,W,H);
     P.forEach(p=>{const k=p.k,dx=p.x-mx,dy=p.y-my,d=Math.hypot(dx,dy);if(d<170&&!calm){const f=(170-d)/170*.9;p.vx+=dx/d*f*.05*dt;p.vy+=dy/d*f*.05*dt}
