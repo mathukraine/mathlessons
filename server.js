@@ -22,7 +22,7 @@ http.createServer((req, res) => {
   if (req.method === 'GET' && req.url === '/api/students') return send(Object.values(db).map(s => s.name));
   if (req.method === 'POST' && req.url.startsWith('/api/')) {
     let b = '';
-    req.on('data', c => { b += c; if (b.length > 5e6) req.destroy(); });
+    req.on('data', c => { b += c; if (b.length > 5e7) req.destroy(); });
     req.on('end', () => {
       try {
         const j = JSON.parse(b), name = String(j.name || '').trim().slice(0, 40);
