@@ -362,6 +362,70 @@ body:has(.wb) #stb{display:none}
 .kids .icard{cursor:pointer}
 .kids .seg .tab.on,.kids .pctl .tab.on{background:#E7ECFF;color:var(--cobalt);border-color:#BFCBFF}.kids .alg .tab.on{background:#fff;color:var(--cobalt);border-color:var(--line)}.pctl .tab.on{background:#E7ECFF;color:var(--cobalt);border-color:#BFCBFF}
 .it b{white-space:nowrap}.it.tk b{min-width:42px}.it.tk b:after{content:"✓";margin-left:3px}
+
+/* ===== v5: чітко видно пройдене ===== */
+body .card.dn{background:linear-gradient(135deg,#d8f7a0,#b9ec62)!important;border:3px solid #4d9a00!important;box-shadow:0 8px 22px -10px #4d9a00}
+body .card.dn:after{content:"✓";width:34px;height:34px;top:auto;bottom:12px;right:14px;background:#2e7d00;color:#fff;font-size:20px;box-shadow:0 3px 8px #2e7d0066}
+body .card.dn h3{color:#1c4a00}
+body .card.pr{background:linear-gradient(135deg,#fff6cf,#ffe58a)!important;border:3px solid #e0a000!important}
+body .card.cur{outline:4px solid var(--cobalt);outline-offset:3px}
+.card .n{display:flex;flex-wrap:wrap;gap:4px;align-items:center}
+.bdg{font:800 10px var(--f-ui);padding:3px 8px;border-radius:99px;background:#2e7d00;color:#fff;letter-spacing:.02em}
+.bdg.w{background:#e0a000}.bdg.here{background:var(--cobalt)}
+.mp{height:10px;border-radius:10px;background:#0e153018;overflow:hidden}
+.mp i{display:block;height:100%;background:linear-gradient(90deg,#4d9a00,#9be000);border-radius:10px;transition:width .5s}
+.mp.big{height:14px;margin-top:10px;min-width:220px}
+body .ex.dn{background:linear-gradient(135deg,#d8f7a0,#b9ec62)!important;border:3px solid #4d9a00!important;position:relative}
+body .ex.dn:after{content:"✓";position:absolute;right:8px;top:8px;width:26px;height:26px;border-radius:50%;background:#2e7d00;color:#fff;display:grid;place-items:center;font:800 16px var(--f-ui)}
+body .ex.dn small{background:#2e7d00;color:#fff}
+body .ex.pt{background:#fff0d6;border:3px solid #f59e0b}body .ex.pt small{background:#f59e0b;color:#fff}
+body .ex.cur{outline:4px solid var(--cobalt);outline-offset:2px}
+.here2{font:700 10px var(--f-ui);color:var(--cobalt);font-style:normal}
+.panel.cont{border:3px solid var(--cobalt);background:#eef2ff!important}.lx{color:var(--cobalt)}
+/* оцінка за заняття */
+.grade{display:inline-flex;align-items:baseline;gap:8px;margin:10px 0;padding:10px 26px;border-radius:26px;border:4px solid;flex-wrap:wrap;justify-content:center}
+.grade span{font:700 14px var(--f-ui);width:100%;text-align:center}.grade b{font:800 64px/1 var(--f-disp)}.grade em{font-style:normal;font-weight:700}
+.grade.g3{background:#d8f7a0;border-color:#4d9a00;color:#1c4a00}.grade.g2{background:#fff0b8;border-color:#e0a000;color:#7a5200}.grade.g1{background:#ffe0e0;border-color:#e5384b;color:#8a1020}
+.medal{font:700 20px var(--f-disp);margin:6px 0}
+.rs{display:flex;gap:6px;flex-wrap:wrap;justify-content:center;margin:10px 0 16px}.rc{padding:4px 10px;border-radius:99px;background:#fff;border:1px solid var(--line2);font-weight:700;font-size:13px}.rc.r1{background:#e6f9c8}.rc.r3{background:#fff0d6}
+/* дешева анімація фону */
+#floaters{position:fixed;inset:0;z-index:0;pointer-events:none;overflow:hidden}
+#floaters span{position:absolute;bottom:-60px;font-size:var(--z);opacity:.45;animation:flt var(--d) linear var(--s) infinite;will-change:transform}
+@keyframes flt{0%{transform:translate3d(0,0,0) rotate(0)}50%{transform:translate3d(30px,-55vh,0) rotate(180deg)}100%{transform:translate3d(-10px,-115vh,0) rotate(360deg)}}
+body:not(.kids) #floaters,body[data-scr=prac] #floaters{display:none}
+
+/* ===== v6: свої вправи ===== */
+.cxs{border:3px dashed var(--cobalt);background:#f5f7ff!important}
+.cxg{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:12px;margin-bottom:14px}
+.cxc{position:relative}
+.cxo{width:100%;display:flex;flex-direction:column;gap:6px;text-align:left;background:#fff;border:2px solid var(--line2);border-radius:var(--r2);padding:8px;min-width:0}
+.cxo:hover{border-color:var(--cobalt);transform:translateY(-2px)}
+.cxo b{font:600 13px var(--f-ui);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.cxo small{width:max-content;background:var(--bg);border-radius:8px;padding:3px 9px;font-size:11px;font-weight:700}
+.cxt{height:96px;border-radius:10px;overflow:hidden;background:var(--bg);display:grid;place-items:center;font-size:34px}
+.cxt img{width:100%;height:100%;object-fit:cover;object-position:top}
+.cxc.dn .cxo{background:linear-gradient(135deg,#d8f7a0,#b9ec62);border:3px solid #4d9a00}.cxc.dn small{background:#2e7d00;color:#fff}
+.cxc.pt .cxo{background:#fff0d6;border:3px solid #f59e0b}.cxc.pt small{background:#f59e0b;color:#fff}
+.cxx{position:absolute;right:6px;top:6px;width:30px;height:30px;border-radius:50%;background:#fff;border:1px solid var(--line2);font-size:14px;padding:0;display:grid;place-items:center}
+.cxx:hover{background:#ffe0e0}
+.cxf{display:flex;flex-direction:column;gap:12px}
+.cxl{display:flex;flex-direction:column;gap:4px;font-weight:700;font-size:13px}
+.cxl input,.cxl textarea{font:500 15px var(--f-ui);padding:10px 12px;border:1px solid var(--line2);border-radius:12px;width:100%}
+.cxd{display:flex;gap:14px;align-items:center;justify-content:center;flex-wrap:wrap;text-align:center;padding:22px;border:3px dashed var(--cobalt);border-radius:20px;background:#fff}
+.cxd:focus,.cxd:hover{background:#eef2ff;outline:none}
+.cxpick{display:inline-block;cursor:pointer;margin-top:6px}
+.cxp{display:flex;gap:10px;flex-wrap:wrap}
+.cxpv{position:relative}.cxpv img{height:110px;border-radius:12px;border:2px solid var(--line2);display:block}
+.cxpv button{position:absolute;right:-6px;top:-6px;width:26px;height:26px;border-radius:50%;background:var(--coral);color:#fff;border:0;padding:0;font-weight:800}
+.cxi{display:block;max-width:100%;margin-top:12px;border-radius:14px;border:2px solid var(--line2);cursor:zoom-in;background:#fff}
+.cxtxt{display:block;margin-top:6px;font-weight:500}
+.lbx{position:fixed;inset:0;z-index:200;background:#0e1530e6;display:grid;place-items:center;overflow:auto;padding:16px;cursor:zoom-out}
+.lbx img{max-width:100%;max-height:100%;border-radius:12px;background:#fff}
+.bdg.c{background:#7c5cff}
+
+.cxtop{border:2px dashed var(--cobalt)!important;color:var(--cobalt)}
+.cxm{position:fixed;inset:0;z-index:150;background:#0e1530b3;display:grid;place-items:center;padding:16px;overflow:auto}
+.cxmc{background:#fff;border-radius:26px;padding:24px;width:min(640px,100%);max-height:94vh;overflow:auto;box-shadow:0 30px 80px #0e153066}
 </style>
 </head>
 <body>
@@ -461,7 +525,7 @@ function check(t,v){
 // ===== дані учня і збереження =====
 const FOX=['Подумай не поспішаючи.','Ти впораєшся! 💪','Крок за кроком.','Перевір знаки та порядок дій.'],OKF=['Бездоганно! 🎉','Так тримати!','Точно в ціль! 🎯','Супер! ✨'],NOF=['Майже! Спробуй ще раз.','Перевір обчислення ще раз.','Не здавайся, ти близько!'];
 const EMO=['🧪','⚖️','🔢','➗','🚀','⚡','🧱','✖️','📐','🧩','🎯','🔮','🌈','🍰'],COL=['#e11d48','#d97706','#16a34a','#0ea5e9','#7c5cff','#db2777','#0d9488','#ea580c'];
-let D=null,V={v:'home'},grade=+ls.get('g')||5,subj='a',SS=null,lastSig='',pt;
+let D=null,V={v:'home'},grade=+ls.get('g')||5,subj='a',SS=null,lastSig='',pt,FOCUS=null,lastV='';
 const blank=n=>({name:n,topics:{},log:[],tests:[],last:null});
 const kk=(g,s,n)=>g+s+n,tp=k=>D.topics[k]||{},tw=k=>D.topics[k]||(D.topics[k]={seen:0,best:0,done:0});
 const isDone=k=>{const p=tp(k),x=vsx(k);return x.length?x.every(n=>(p.x||{})[n]):!!p.seen};
@@ -579,7 +643,7 @@ function stats(){
       else if(pops%7==0)toast('🫧 Лопнуто '+pops+' символів! Чудова реакція.')}
     else{spark(e.clientX,e.clientY,null,10);B.push({ring:1,x:e.clientX,y:e.clientY,l:1,c:'#2B4EFF'})}});
   function frame(now){
-    // requestAnimationFrame(frame);if(document.hidden)return;const dt=Math.min(40,now-last)/16.7;last=now;
+    requestAnimationFrame(frame);if(document.hidden)return;const dt=Math.min(40,now-last)/16.7;last=now;
     const calm=scr()=='prac',al=calm?.0:1;c.style.opacity=calm?.28:1;
     x.clearRect(0,0,W,H);
     P.forEach(p=>{const k=p.k,dx=p.x-mx,dy=p.y-my,d=Math.hypot(dx,dy);if(d<170&&!calm){const f=(170-d)/170*.9;p.vx+=dx/d*f*.05*dt;p.vy+=dy/d*f*.05*dt}
@@ -591,7 +655,7 @@ function stats(){
       if(b.ring){x.beginPath();x.arc(b.x,b.y,(1-b.l)*70,0,6.28);x.strokeStyle=b.c;x.globalAlpha=b.l*.5;x.lineWidth=2;x.stroke()}
       else{b.x+=b.vx*dt;b.y+=b.vy*dt;b.vy+=.06*dt;x.globalAlpha=b.l;x.fillStyle=b.c;x.beginPath();x.arc(b.x,b.y,b.s*b.l,0,6.28);x.fill()}}
     x.globalAlpha=1}
-  requestAnimationFrame(frame);
+  // requestAnimationFrame(frame);
   addEventListener('kidsmode',()=>{P=[];fit()});
 })();
 
@@ -626,31 +690,34 @@ function render(){
   const sig=V.v+(SS&&V.v=='prac'?SS.k+SS.i:'')+(V.k||'')+grade+subj,b={home,topic,prac,me,stats}[V.v]();
   $('#app').innerHTML=`<div class="hd"><span class="logo" id="lg">🪐 Математичний <span class="g">всесвіт</span></span><span class="row" style="margin:0"><span class="pill">⭐ ${XP()} XP · Рівень ${1+Math.floor(XP()/60)}</span>${streak()?`<span class="pill" title="Днів поспіль із вправами">🔥 ${streak()}</span>`:''}<button class="tab" id="stb" title="Статистика по днях і місяцях">📅 Статистика</button><button class="tab" id="mb">👤 ${esc(D.name)}</button><button class="tab" id="sw">Змінити учня</button></span></div><main class="${sig!==lastSig?'page':''}">${b.h}</main>`;
   lastSig=sig;{const kd=grade<=6;if(document.body.classList.contains('kids')!==kd){document.body.classList.toggle('kids',kd);dispatchEvent(new Event('kidsmode'))}document.body.dataset.scr=V.v}$('#stb').onclick=()=>{V={v:'stats'};render()};if($('#gst'))$('#gst').onclick=()=>{V={v:'stats'};render()};if(grade<=6&&V.v=='home')$('main').insertAdjacentHTML('afterbegin',`<p class="fact">💡 <b>Чи знаєш?</b> ${FACTS[(Math.floor(Date.now()/36e5)+grade)%FACTS.length]}</p>`);$('#lg').onclick=()=>{V={v:'home'};render()};$('#mb').onclick=()=>{V={v:'me'};render()};$('#sw').onclick=()=>{D=null;SS=null;render()};b.b&&b.b();
+  if(FOCUS){const el=document.querySelector(FOCUS.sel);FOCUS=null;if(el)el.scrollIntoView({block:'center'});else scrollTo(0,0)}else if(V.v!==lastV)scrollTo(0,0);
+  lastV=V.v;
 }
 function home(){
-  const L=T[grade][subj],tot=L.length,dn=L.filter(([n])=>isDone(kk(grade,subj,n))).length,lt=D.last&&find(D.last),q=(V.q||'').toLowerCase();
+  const L=T[grade][subj],tot=L.length,dn=L.filter(([n])=>isDone(kk(grade,subj,n))).length,rp=resume(),lt=rp?find(rp.k):(D.last&&find(D.last)),curK=D.lp&&find(D.lp.k)?D.lp.k:D.last,q=(V.q||'').toLowerCase();
   const vis=L.filter(([n,t])=>!q||t.toLowerCase().includes(q)||('§'+n).includes(q));
   return{h:`<h1 style="font-size:clamp(26px,4.5vw,42px);margin:14px 0 6px">${grade} клас · <span class="g">${subj=='a'?'Алгебра':'Геометрія'}</span></h1><p class="mut">Обери клас і тему. Кожна картка — окремий параграф підручника.</p>
   <div class="tabs">${[5,6,7,8,9,10,11].map(g=>`<button class="tab ${g==grade?'on':''}" data-g="${g}">${g} клас</button>`).join('')}</div>
   <div class="tabs"><button class="tab ${subj=='a'?'on':''}" data-s="a">🧮 Алгебра</button><button class="tab ${subj=='g'?'on':''}" data-s="g">📐 Геометрія</button><input id="q" placeholder="🔎 Пошук теми або §..." value="${esc(V.q||'')}"></div>
-  ${lt?`<div class="panel"><b>📍 Де зупинились:</b> ${lt.g} клас · § ${lt.n}. ${lt.title}<div class="row"><button class="btn" id="ct">Продовжити →</button></div></div>`:''}
-  ${tot?`<div class="pill" style="display:block;border-radius:18px;margin-bottom:14px">Виконано ${dn} з ${tot} тем<div class="bar"><i style="width:${dn/tot*100}%"></i></div></div><div class="grid">${vis.map(([n,t],i)=>{const k=kk(grade,subj,n),p=tp(k),d1=isDone(k),sx=vsx(k),c1=sx.filter(x=>(p.x||{})[x]).length;return`<button class="card ${d1?'dn':''}" style="--c:${COL[n%8]};--i:${i}" data-k="${k}"><span class="n">§ ${n}</span><span class="e">${EMO[n%14]}</span><h3>${t}</h3><div class="f"><span>${d1?'✅ виконано':sx.length?c1+' з '+sx.length+' вправ':GEN[k]?'вправи ✍️':'скоро ✨'}</span><span class="st">${stars(stN(k))}</span></div></button>`}).join('')}</div>`:`<div class="panel c">Тут поки немає тем. Надішли скріншот змісту підручника — і я додам їх ✨</div>`}`,
+  ${lt?`<div class="panel cont"><b>📍 Де зупинились:</b> ${lt.g} клас · § ${lt.n}. ${lt.title}${rp&&rp.last?` · <b class="lx">вправа ${rp.last}</b>`:''}<div class="row"><button class="btn" id="ct">${rp&&rp.vi>=0?'Продовжити → '+rp.lab:'Продовжити →'}</button>${rp?'<button class="btn l" id="ct2">Відкрити тему</button>':''}</div></div>`:''}
+  ${tot?`<div class="pill" style="display:block;border-radius:18px;margin-bottom:14px">Виконано ${dn} з ${tot} тем<div class="bar"><i style="width:${dn/tot*100}%"></i></div></div><div class="grid">${vis.map(([n,t],i)=>{const k=kk(grade,subj,n),p=tp(k),d1=isDone(k),sx=vsx(k),c1=sx.filter(x=>(p.x||{})[x]).length;return`<button class="card ${d1?'dn':''} ${!d1&&c1?'pr':''} ${k==curK?'cur':''}" style="--c:${COL[n%8]};--i:${i}" data-k="${k}"><span class="n">§ ${n}${d1?' <b class="bdg">✅ ПРОЙДЕНО</b>':c1?' <b class="bdg w">⏳ В ПРОЦЕСІ</b>':''}${k==curK?' <b class="bdg here">📍 МИ ТУТ</b>':''}${(p.cx||[]).length?` <b class="bdg c">🖼 ${p.cx.length}</b>`:''}</span><span class="e">${EMO[n%14]}</span><h3>${t}</h3>${sx.length?`<div class="mp"><i style="width:${c1/sx.length*100}%"></i></div>`:''}<div class="f"><span>${d1?'✅ виконано':sx.length?c1+' з '+sx.length+' вправ':GEN[k]?'вправи ✍️':'скоро ✨'}</span><span class="st">${stars(stN(k))}</span></div></button>`}).join('')}</div>`:`<div class="panel c">Тут поки немає тем. Надішли скріншот змісту підручника — і я додам їх ✨</div>`}`,
   b(){document.querySelectorAll('[data-g]').forEach(b=>b.onclick=()=>{grade=+b.dataset.g;ls.set('g',grade);V.q='';render()});
    document.querySelectorAll('[data-s]').forEach(b=>b.onclick=()=>{subj=b.dataset.s;render()});
    $('#q').oninput=e=>{V.q=e.target.value;const p=e.target.selectionStart;render();$('#q').focus();$('#q').setSelectionRange(p,p)};
    document.querySelectorAll('[data-k]').forEach(b=>b.onclick=()=>{V={v:'topic',k:b.dataset.k};render()});
-   if(lt)$('#ct').onclick=()=>{grade=lt.g;subj=lt.s;V={v:'topic',k:D.last};render()}}};
+   if(lt){const k0=rp?rp.k:D.last,go=()=>{grade=lt.g;subj=lt.s;ls.set('g',grade);V={v:'topic',k:k0};FOCUS={sel:'.ex.cur'};render()};$('#ct').onclick=()=>{if(rp&&rp.vi>=0){grade=lt.g;subj=lt.s;ls.set('g',grade);begin(rp.k,'one',rp.vi)}else go()};if($('#ct2'))$('#ct2').onclick=go}}};
 }
 function topic(){
   const k=V.k,t=find(k),p=tp(k),g=GEN[k],all=g?ids(k):[],H=hid(k),vis=all.map((_,i)=>i).filter(i=>!H[all[i]]),n=vis.length,sx=vsx(k),c1=sx.filter(x=>(p.x||{})[x]).length,d1=isDone(k),ed=!!(V.ed&&g),nh=all.length-n;
-  const card=(i,edit)=>{const r=g[i](),id=all[i],ok=r.n&&(p.x||{})[r.n],tm=(p.tm||{})[id],hd=H[id];return`<button class="ex ${edit?(hd?'hd':'sel'):ok?'dn':''}" data-${edit?'e':'v'}="${i}"><b>${r.n?'№'+r.n:'Вправа '+(i+1)}</b><small>${edit?(hd?'🚫 прибрано':'✓ залишено'):ok?'✓ виконано'+(tm?' · ⏱ '+tmF(tm):''):r.items.length?r.items.length+' '+pl(r.items.length):r.fig?'з малюнками':'задача'}</small></button>`};
+  const card=(i,edit)=>{const r=g[i](),id=all[i],ok=r.n&&(p.x||{})[r.n],tm=(p.tm||{})[id],hd=H[id],pt=!ok&&r.n&&(p.pt||{})[r.n],cu=!edit&&D.lp&&D.lp.k==k&&D.lp.id==id;return`<button class="ex ${edit?(hd?'hd':'sel'):ok?'dn':pt?'pt':''} ${cu?'cur':''}" data-${edit?'e':'v'}="${i}"><b>${r.n?'№'+r.n:'Вправа '+(i+1)}</b>${cu?'<i class="here2">📍 тут зупинились</i>':''}<small>${edit?(hd?'🚫 прибрано':'✓ залишено'):ok?'✓ виконано'+(tm?' · ⏱ '+tmF(tm):''):pt?'🔁 повторити':r.items.length?r.items.length+' '+pl(r.items.length):r.fig?'з малюнками':'задача'}</small></button>`};
   return{h:`<button class="tab" id="bk">←</button>
-  <div class="panel hero ${d1?'dnp':''}" style="margin-top:16px"><div class="em">${d1?'🏆':EMO[t.n%14]}</div><div><span class="mut">Тема ${t.n} · ${t.g} клас</span><h2 style="font-size:clamp(20px,3.5vw,32px);margin:4px 0"><span class="g">${t.title}</span></h2><span class="mut">Усього вправ: ${n}${sx.length?' · виконано '+c1+' з '+sx.length:''}${nh?' · 🚫 прибрано '+nh:''} · <span class="st">${stars(stN(k))}</span>${d1?' · ✅ тему виконано':''}</span></div></div>
+  <div class="panel hero ${d1?'dnp':''}" style="margin-top:16px"><div class="em">${d1?'🏆':EMO[t.n%14]}</div><div><span class="mut">Тема ${t.n} · ${t.g} клас</span><h2 style="font-size:clamp(20px,3.5vw,32px);margin:4px 0"><span class="g">${t.title}</span></h2><span class="mut">Усього вправ: ${n}${sx.length?' · виконано '+c1+' з '+sx.length:''}${nh?' · 🚫 прибрано '+nh:''} · <span class="st">${stars(stN(k))}</span>${d1?' · ✅ тему виконано':''}</span>${sx.length?`<div class="mp big"><i style="width:${c1/sx.length*100}%"></i></div>`:''}</div></div>
   ${g?(ed?`<div class="panel"><b>✏️ Редагування вправ для учня «${esc(D.name)}»</b><p class="mut" style="margin:6px 0 0">Натисни на вправу, щоб прибрати її (🚫) або повернути (✓). Прибрані вправи не показуються цьому учню й не враховуються в прогресі. Для інших учнів нічого не змінюється.</p><div class="row"><button class="btn l" id="sa">✅ Показати всі</button><button class="btn l" id="ha">🚫 Прибрати всі</button><button class="btn" id="dn">Готово</button></div></div>
-  <div class="exg">${all.map((_,i)=>card(i,true)).join('')}</div>`:`<div class="row">${n?`<button class="btn" id="ar">▶ Усі вправи по порядку (${n})</button><button class="btn l" id="rn">🎲 5 випадкових вправ</button><button class="btn l" id="ts">🎯 Тест по темі (3 вправи)</button>`:''}<button class="btn l" id="ed">✏️ Редагувати вправи${nh?' ('+nh+' прибрано)':''}</button></div>
+  <div class="exg">${all.map((_,i)=>card(i,true)).join('')}</div>`:`<div class="row">${n?`<button class="btn" id="ar">▶ Усі вправи по порядку (${n})</button><button class="btn l" id="rn">🎲 5 випадкових вправ</button><button class="btn l" id="ts">🎯 Тест по темі (3 вправи)</button>`:''}<button class="btn l" id="ed">✏️ Редагувати вправи${nh?' ('+nh+' прибрано)':''}</button><button class="btn l cxtop" id="cxt">➕ Своя вправа${(p.cx||[]).length?' ('+p.cx.length+')':''}</button></div>
   ${n?`<h3 style="font-size:16px;margin:24px 0 12px">Або обери вправу:</h3><div class="exg">${vis.map(i=>card(i,false)).join('')}</div>`:`<div class="panel c">Усі вправи цієї теми прибрано для цього учня. Натисни «✏️ Редагувати вправи», щоб повернути потрібні.</div>`}`):`<div class="panel c">Вправи й тест до цієї теми скоро з’являться ✨</div>`}
-  ${sx.length?'':`<div class="row"><button class="btn ${p.seen?'ok':'l'}" id="sn">${p.seen?'✅ Тему пройдено':'Відмітити тему як пройдену'}</button></div>`}`,
-  b(){$('#bk').onclick=()=>{V={v:'home'};render()};
+  ${sx.length?'':`<div class="row"><button class="btn ${p.seen?'ok':'l'}" id="sn">${p.seen?'✅ Тему пройдено':'Відмітити тему як пройдену'}</button></div>`}
+  ${cxSec(k)}`,
+  b(){cxBind(k);$('#bk').onclick=()=>{FOCUS={sel:`[data-k="${k}"]`};V={v:'home'};render()};
    if($('#sn'))$('#sn').onclick=()=>{const x=tw(k);x.seen=x.seen?0:1;x.sd=x.seen?Date.now():0;D.last=k;persist();render()};
    if(g){
     if($('#ed'))$('#ed').onclick=()=>{V.ed=1;render()};
@@ -666,7 +733,7 @@ function begin(k,mode,vi){
   if(mode=='all')tasks=vis.map(mk);else if(mode=='one')tasks=[mk(vi)];
   else{const gen=vis.filter(i=>id[i][0]=='g'),pool=mode=='test'&&gen.length?gen:vis;if(!pool.length)return;tasks=Array.from({length:mode=='test'?3:5},()=>mk(pick(pool)))}
   if(!tasks.length)return;
-  SS={k,mode,vi,tasks,i:0,ok:0,sk:0,rm:0,st:'ask',tab:'nb',fox:pick(FOX),fin:0};NB.s=[];D.last=k;V={v:'prac',k};tmReset();persist();render();
+  SS={k,mode,vi,tasks,i:0,ok:0,sk:0,rm:0,st:'ask',tab:'nb',fox:pick(FOX),fin:0,rs:[],pt:0,t0:Date.now()};NB.s=[];D.last=k;V={v:'prac',k};tmReset();persist();render();
 }
 const NB={s:[],c:'#1d4ed8',w:3,er:0};
 const FSZ=[18,21,25];let FS=+ls.get('fs');if(!(FS>=0&&FS<3))FS=1;
@@ -674,10 +741,14 @@ let NM=['open','wide','closed'].includes(ls.get('nbm'))?ls.get('nbm'):'open';
 const setNM=m=>{NM=m;ls.set('nbm',m);render()};
 function prac(){
   const n=SS.tasks.length,g=GEN[SS.k],tot=n-(SS.sk||0);
-  if(SS.fin){const pc=tot>0?Math.round(SS.ok/tot*100):0,all=SS.mode=='all';
-   return{h:`<div class="panel c"><div style="font-size:64px;animation:bob 2s infinite">${tot<=0?'🙂':pc>=80?'🏆':pc>=50?'👍':'💪'}</div><h2>${SS.mode=='test'?'Тест':'Вправи'} завершено!</h2><p class="mut">${tot>0?`Виконано: <b>${SS.ok} з ${tot}</b> (${pc}%)`:'Вправ для виконання не залишилось'}${SS.sk?` · ⏭ пропущено: ${SS.sk}`:''}${SS.rm?` · 🚫 прибрано для учня: ${SS.rm}`:''}</p><div class="row" style="justify-content:center">${all||!(tot>0||SS.rm)?'':`<button class="btn" id="a1">${SS.mode=='test'?'Новий тест':'Ще 5 вправ'}</button>`}<button class="btn ${all?'':'l'}" id="a2">До теми</button></div></div>`,
-   b(){if(pc>=50&&tot>0)conf();if($('#a1'))$('#a1').onclick=()=>begin(SS.k,SS.mode);$('#a2').onclick=()=>{V={v:'topic',k:SS.k};render()}}}}
-  const t=SS.tasks[SS.i],id=t._id,items=t.items,P=tp(SS.k),lab={all:'Усі вправи',rnd:'Випадкові',test:'Тест',one:'Вправа '+(t.n?'№'+t.n:(SS.vi||0)+1)}[SS.mode],was=t.n&&(P.x||{})[t.n],ask=SS.st=='ask',solo=NM=='closed';
+  if(SS.fin){const pc=tot>0?Math.round(SS.ok/tot*100):0,all=SS.mode=='all'||SS.mode=='cx',R=lessonReport();
+   return{h:`<div class="panel c lesson"><div style="font-size:64px;animation:bob 2s infinite">${tot<=0?'🙂':R.sc>=.8?'🏆':R.sc>=.5?'👍':'💪'}</div><h2>${SS.mode=='test'?'Тест':'Заняття'} завершено!</h2>
+   ${tot>0?`<div class="grade g${R.sc>=.8?3:R.sc>=.5?2:1}"><span>Оцінка за заняття</span><b>${R.g}</b><em>з 12</em></div><div class="medal">${R.medal}</div><p class="mut">${R.say}</p>`:''}
+   <p class="mut">${tot>0?`Виконано: <b>${SS.ok} з ${tot}</b> (${pc}%)${SS.pt?` · 🔁 з помилками: ${SS.pt}`:''}`:'Вправ для виконання не залишилось'}${SS.sk?` · ⏭ пропущено: ${SS.sk}`:''}${SS.rm?` · 🚫 прибрано для учня: ${SS.rm}`:''}${R.min?` · ⏱ ${R.min} хв`:''}</p>
+   ${(SS.rs||[]).length?`<div class="rs">${SS.rs.map(r=>`<span class="rc r${r.r}">${r.r==1?'✅':r.r==3?'🔁':r.r==2?'⏭':'❌'} ${r.n}</span>`).join('')}</div>`:''}
+   <div class="row" style="justify-content:center">${all||!(tot>0||SS.rm)?'':`<button class="btn" id="a1">${SS.mode=='test'?'Новий тест':'Ще 5 вправ'}</button>`}<button class="btn ${all?'':'l'}" id="a2">До теми</button></div></div>`,
+   b(){if(R.sc>=.5&&tot>0)conf();if($('#a1'))$('#a1').onclick=()=>begin(SS.k,SS.mode);$('#a2').onclick=goTopic}}}
+  const t=SS.tasks[SS.i],id=t._id,items=t.items,P=tp(SS.k),lab={cx:'Своя вправа',all:'Усі вправи',rnd:'Випадкові',test:'Тест',one:'Вправа '+(t.n?'№'+t.n:(SS.vi||0)+1)}[SS.mode],was=t.n&&(P.x||{})[t.n],ask=SS.st=='ask',solo=NM=='closed';
   const tk=t._tk||(t._tk=items.map((_,i)=>t.n?(was?1:((P.it||{})[id]||[])[i]?1:0):0)),nTk=tk.filter(Boolean).length,fo=figOn(SS.k,id),tmOn=TMon();
   const nv=SS.mode=='one'?nextV(SS.k,SS.vi):-1,last=SS.mode=='one'?nv<0:SS.i+1>=n,nl=SS.mode=='one'?(last?'До теми':'Наступна вправа →'):(last?'Завершити 🏁':'Наступна вправа →');
   return{h:`<div class="wb ${solo?'solo':NM=='wide'?'wide':''}">
@@ -687,9 +758,9 @@ function prac(){
   <section class="task"><div class="task-body al-${AL}"><p class="instr" style="font-size:${FSZ[FS]}px">${t.n?`<b class="nb">№${t.n}</b>`:''}${t.q}</p>
    <div class="items ${items.some(e=>e.replace(/<[^>]+>/g,'').length>72)?'wide':''} ${SS.st=='done'?'okx':''}" style="--fs:${FSZ[FS]}px">${items.map((e,i)=>`<div class="it ${tk[i]?'tk':''}" data-ti="${i}" style="--n:${i}" role="button" tabindex="0" title="Натисни, щоб відмітити, що приклад зроблено"><b>${(t.st||1)+i}</b><span class="v">${e}</span></div>`).join('')}</div></div>
    ${solo?FIGS(t,fo,items):''}
-   <aside class="task-act">${ask?`${MAS(SS.fox)}<button class="btn ${items.length&&nTk==items.length?'pulse':''}" id="yes">${IC('check')} Виконано</button><button class="btn part" id="part" title="Вправу зроблено, але з помилками — її варто повторити">${IC('half',16)} Не добре</button><button class="btn no" id="no" title="Вправу не виконано">${IC('x')} Не виконано</button><div class="act3"><button class="lnk" id="sk" title="Перейти далі, не зараховуючи цю вправу">Пропустити</button><button class="lnk" id="rm" title="Більше не показувати цю вправу цьому учню">Прибрати для учня</button></div>${STARS(tk,items.length)}${items.length?`<p class="note" id="tkn">${tkT(nTk,items.length)}</p>`:'<p class="note">Розв’яжи в зошиті, потім відміть результат.</p>'}`:`${SS.st=='done'?`<div class="okb">Вправу виконано!</div>${grade<=6?`<p class="fact sm">💡 ${FACTS[(SS.i*3+(SS.k||'').length)%FACTS.length]}</p>`:''}`:SS.st=='part'?'<div class="okb part">Зроблено, але є помилки — варто повторити</div>':'<div class="okb no2">Не виконано — повернешся до неї пізніше</div>'}<button class="btn" id="nx">${nl}</button>`}</aside></section>
+   <aside class="task-act">${ask?`${MAS(SS.fox)}<button class="btn ${items.length&&nTk==items.length?'pulse':''}" id="yes">${IC('check')} Виконано</button><button class="btn part" id="part" title="Вправу зроблено, але з помилками — її варто повторити">${IC('half',16)} Не добре</button><button class="btn no" id="no" title="Вправу не виконано">${IC('x')} Не виконано</button><div class="act3"><button class="lnk" id="sk" title="Перейти далі, не зараховуючи цю вправу">Пропустити</button>${t._c?'':'<button class="lnk" id="rm" title="Більше не показувати цю вправу цьому учню">Прибрати для учня</button>'}</div>${STARS(tk,items.length)}${items.length?`<p class="note" id="tkn">${tkT(nTk,items.length)}</p>`:'<p class="note">Розв’яжи в зошиті, потім відміть результат.</p>'}`:`${SS.st=='done'?`<div class="okb">Вправу виконано!</div>${grade<=6?`<p class="fact sm">💡 ${FACTS[(SS.i*3+(SS.k||'').length)%FACTS.length]}</p>`:''}`:SS.st=='part'?'<div class="okb part">Зроблено, але є помилки — варто повторити</div>':'<div class="okb no2">Не виконано — повернешся до неї пізніше</div>'}<button class="btn" id="nx">${nl}</button>`}</aside></section>
   ${solo?'':`<section class="paper"><div class="nbw"><canvas id="cv"></canvas></div>${FIGS(t,fo,items,1)}<div class="ptools ${TLH?'hid':''}" id="tools"></div><div class="pctl"><button class="tab ${TLH?'':'on'}" id="tlh" title="${TLH?'Показати панель малювання':'Сховати панель малювання, щоб не заважала'}">${IC('pen',16)} ${TLH?'Показати панель':'Сховати панель'}</button>${t.fig&&!fo?`<button class="tab" id="fgt">${IC('image')} Показати малюнок</button>`:''}<button class="tab" id="nw" title="${NM=='wide'?'Показати умову повністю':'Сховати приклади, щоб було більше місця'}">${IC(NM=='wide'?'min':'max')} ${NM=='wide'?'Умова':'Розширити'}</button><button class="tab" id="nc" title="Сховати зошит" aria-label="Закрити зошит">${IC('x')}</button></div></section>`}</div>`,
-  b(){dragInit();ctlInit();$('#bk').onclick=()=>{V={v:'topic',k:SS.k};render()};
+  b(){trackLp(t);dragInit();ctlInit();$('#bk').onclick=goTopic;
    $('#fm').onclick=()=>{FS=Math.max(0,FS-1);ls.set('fs',FS);render()};$('#fp').onclick=()=>{FS=Math.min(2,FS+1);ls.set('fs',FS);render()};
    if(solo)$('#nbo').onclick=()=>setNM('open');else{$('#nw').onclick=()=>setNM(NM=='wide'?'open':'wide');$('#nc').onclick=()=>setNM('closed');tools();nbInit()}
    $('#gfg').onclick=()=>{Object.values(D.topics).forEach(p=>{delete p.nf});setS('fg',FGon()?0:1);render()};
@@ -697,10 +768,10 @@ function prac(){
    if(tmOn&&ask)TI=setInterval(()=>{const e=$('#tmv');if(e)e.textContent=tmF(tmSec())},500);
    if(t.fig)$('#fgt').onclick=()=>{const x=tw(SS.k);x.nf=x.nf||{};x.nf[id]=fo?1:2;persist();render()};
    document.querySelectorAll('[data-ti]').forEach(el=>{const f=()=>{const i=+el.dataset.ti;tk[i]=tk[i]?0:1;el.classList.toggle('tk',!!tk[i]);tickFx(el,!!tk[i],tk);if(t.n){const x=tw(SS.k);x.it=x.it||{};x.it[id]=tk.slice();persist()}const m=tk.filter(Boolean).length;if($('#tkn'))$('#tkn').textContent=tkT(m,items.length);if($('#yes'))$('#yes').classList.toggle('pulse',m==items.length)};el.onclick=f;el.onkeydown=e=>{if(e.key==' '||e.key=='Enter'){e.preventDefault();f()}}});
-   if(ask){$('#yes').onclick=()=>{const kd=isKid(),x0=XP(),bt=$('#yes');burstAt(bt,kd?['⭐','🌟','🎉','🎈','✨','🦊']:null);tmStop();res(1);SS.st='done';SS.fox=pick(OKF);doneFx(bt,XP()-x0,kd);render()};$('#part').onclick=()=>{tmStop();res(3);SS.st='part';SS.fox='Добре, що спробував! Повторимо пізніше 💪';snd('part');render()};$('#no').onclick=()=>{tmStop();res(0);SS.st='undone';SS.fox='Нічого страшного 🙂';snd('no');render()};$('#sk').onclick=skip;$('#rm').onclick=rmEx}
-   else $('#nx').onclick=()=>{if(SS.mode=='one'){const v2=nextV(SS.k,SS.vi);if(v2>=0)begin(SS.k,'one',v2);else{V={v:'topic',k:SS.k};render()}}else nxt()}}};
+   if(ask){$('#yes').onclick=()=>{const kd=isKid(),x0=XP(),bt=$('#yes');burstAt(bt,kd?['⭐','🌟','🎉','🎈','✨','🦊']:null);tmStop();res(1);SS.st='done';SS.fox=pick(OKF);doneFx(bt,XP()-x0,kd);render()};$('#part').onclick=()=>{tmStop();res(3);SS.st='part';SS.fox='Добре, що спробував! Повторимо пізніше 💪';snd('part');render()};$('#no').onclick=()=>{tmStop();res(0);SS.st='undone';SS.fox='Нічого страшного 🙂';snd('no');render()};$('#sk').onclick=skip;if($('#rm'))$('#rm').onclick=rmEx}
+   else $('#nx').onclick=()=>{if(SS.mode=='one'){const v2=nextV(SS.k,SS.vi);if(v2>=0)begin(SS.k,'one',v2);else goTopic()}else nxt()}}};
 }
-function res(ok){const t=SS.tasks[SS.i],x=tw(SS.k),okk=ok===1;D.log.push([Date.now(),SS.k,okk?1:0,SS.mode]);logEv(SS.k,t.n,ok===3?3:okk?1:0,tmSec());if(okk){SS.ok++;x.done++}if(ok===3&&t.n){x.pt=x.pt||{};x.pt[t.n]=Date.now()}else if(x.pt&&t.n)delete x.pt[t.n];
+function res(ok){const t=SS.tasks[SS.i],x=tw(SS.k),okk=ok===1;(SS.rs=SS.rs||[]).push({n:t.n?'№'+t.n:'Вправа '+(SS.i+1),r:ok});if(ok===3)SS.pt=(SS.pt||0)+1;if(t._c){x.cd=x.cd||{};x.cp=x.cp||{};if(ok===1){x.cd[t._c]=1;delete x.cp[t._c]}else if(ok===3){x.cp[t._c]=1;delete x.cd[t._c]}else delete x.cd[t._c]}D.log.push([Date.now(),SS.k,okk?1:0,SS.mode]);logEv(SS.k,t.n,ok===3?3:okk?1:0,tmSec());if(okk){SS.ok++;x.done++}if(ok===3&&t.n){x.pt=x.pt||{};x.pt[t.n]=Date.now()}else if(x.pt&&t.n)delete x.pt[t.n];
   if(t.n&&SS.mode!='test'){x.x=x.x||{};if(okk)x.x[t.n]=1;else delete x.x[t.n];if(isDone(SS.k)&&!x.sd)x.sd=Date.now()}
   const s=tmSec();if(t.n&&TMon()&&s>0){x.tm=x.tm||{};x.tm[t.n]=s}
   if(okk&&t.n&&t.items.length){x.it=x.it||{};x.it[t.n]=t.items.map(()=>1);t._tk=t.items.map(()=>1)}
@@ -711,8 +782,9 @@ function finish(){SS.fin=1;const a=SS.tasks.length-(SS.sk||0),x=tw(SS.k),st=a>0?
   if(SS.mode=='test'&&a>0)D.tests.push({t:Date.now(),k:SS.k,s:SS.ok,n:a});
   if(st>x.best&&(SS.mode=='test'||SS.mode=='all'))x.best=st;
   if(a>0&&SS.ok/a>=.6&&(SS.mode=='test'||SS.mode=='all')&&!x.seen&&!vsx(SS.k).length){x.seen=1;x.sd=Date.now()}
+  {const R=lessonReport();if(a>0){x.lg=R.g;D.les=D.les||[];D.les.push({t:Date.now(),k:SS.k,m:SS.mode,ok:SS.ok,n:a,g:R.g,min:R.min});if(D.les.length>500)D.les.splice(0,D.les.length-500)}}
   persist();render()}
-function skip(){{const t0=(SS.tasks&&SS.tasks[SS.i])||{};logEv(SS.k,t0.n,2,0);persist()}tmStop();SS.sk=(SS.sk||0)+1;toast('⏭ Вправу пропущено');
+function skip(){{const t0=(SS.tasks&&SS.tasks[SS.i])||{};logEv(SS.k,t0.n,2,0);(SS.rs=SS.rs||[]).push({n:t0.n?'№'+t0.n:'Вправа',r:2});persist()}tmStop();SS.sk=(SS.sk||0)+1;toast('⏭ Вправу пропущено');
   if(SS.mode=='one'){const nv=nextV(SS.k,SS.vi);if(nv>=0)begin(SS.k,'one',nv);else{V={v:'topic',k:SS.k};render()}}else nxt()}
 function rmEx(){const t=SS.tasks[SS.i],k=SS.k,x=tw(k);x.h=x.h||{};x.h[t._id]=1;persist();tmStop();SS.rm=(SS.rm||0)+1;
   toast('🚫 Вправу прибрано для учня «'+D.name+'». Повернути можна в темі: «✏️ Редагувати вправи».',()=>{const y=tw(k);if(y.h)delete y.h[t._id];persist()});
@@ -760,6 +832,53 @@ function me(){
    $('#ex').onclick=()=>{const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify(D)],{type:'application/json'}));a.download=D.name+'-matsvit.json';a.click()};
    $('#im').onchange=e=>{const f=e.target.files[0];if(!f)return;f.text().then(x=>{try{const d=JSON.parse(x);if(!d.log||!d.topics)throw 0;d.name=D.name;D=d;persist();render()}catch{alert('Файл не підходить')}})}}};
 }
+
+/* ===== v5: запам'ятовування місця, «де зупинились» по вправі, оцінка за заняття ===== */
+function goTopic(){const i=SS&&SS.tasks?Math.min(SS.i,SS.tasks.length-1):-1,t=i>=0&&SS.tasks[i];FOCUS=t&&t._c?{sel:`[data-cx="${t._c}"]`}:t&&t._i!=null?{sel:`.ex[data-v="${t._i}"]`}:null;V={v:'topic',k:SS.k};render()}
+function trackLp(t){if(!t||!D||!SS||t._c)return;if(D.lp&&D.lp.k==SS.k&&D.lp.id==t._id)return;D.lp={k:SS.k,id:t._id,n:t.n||0,t:Date.now()};D.last=SS.k;persist()}
+function exLabel(k,vi){const r=GEN[k][vi]();return r.n?'№'+r.n:'Вправа '+(vi+1)}
+function resume(){const lp=D&&D.lp;if(!lp||!find(lp.k)||!GEN[lp.k])return null;const k=lp.k,id=ids(k),H=hid(k),p=tp(k);let st=id.indexOf(lp.id);if(st<0)st=0;const last=exLabel(k,st);
+  for(let j=0;j<id.length;j++){const i=(st+j)%id.length;if(H[id[i]])continue;const r=GEN[k][i]();if(!(r.n&&(p.x||{})[r.n]))return{k,vi:i,lab:exLabel(k,i),last}}
+  return{k,vi:-1,lab:'',last}}
+function lessonReport(){const tot=SS.tasks.length-(SS.sk||0),sc=tot>0?(SS.ok+.5*(SS.pt||0))/tot:0,g=tot>0?Math.max(1,Math.round(sc*12)):0,min=SS.t0?Math.round((Date.now()-SS.t0)/6e4):0;
+  const medal=sc>=.9?'🥇 Математичний чемпіон':sc>=.75?'🥈 Космонавт-відмінник':sc>=.5?'🥉 Юний дослідник':'🌱 Росте майбутній геній';
+  const say=sc>=.9?'Блискуче! Лис Тімо пишається тобою 🦊':sc>=.75?'Дуже добре! Ще трохи — і буде ідеально.':sc>=.5?'Непогано! Повтори вправи з 🔁 — і стане ще краще.':'Не засмучуйся! Повтори тему ще раз — у тебе вийде 💪';
+  return{sc,g,min,medal,say}}
+(function(){ // легка CSS-анімація замість важкого canvas: 9 символів, працює на відеокарті
+  const f=document.createElement('div');f.id='floaters';f.setAttribute('aria-hidden','true');
+  const E=['⭐','🚀','🧮','🌈','🦊','🔢','🪐','✏️','🧩'];
+  f.innerHTML=E.map((e,i)=>`<span style="left:${6+i*11}%;--d:${16+i*2.3}s;--s:${i*-2.1}s;--z:${28+i%3*10}px">${e}</span>`).join('');
+  document.body.prepend(f)})();
+
+/* ===== v6: свої вправи (скріншот / фото / текст) для кожного параграфа ===== */
+function cxImg(file,cb){const r=new FileReader();r.onload=()=>{const im=new Image();im.onload=()=>{const k=Math.min(1,1300/Math.max(im.width,im.height)),c=document.createElement('canvas');c.width=Math.round(im.width*k);c.height=Math.round(im.height*k);const x=c.getContext('2d');x.fillStyle='#fff';x.fillRect(0,0,c.width,c.height);x.drawImage(im,0,0,c.width,c.height);cb(c.toDataURL('image/jpeg',.72))};im.onerror=()=>toast('Не вдалося відкрити зображення');im.src=r.result};r.readAsDataURL(file)}
+function cxSec(k){const p=tp(k),L=p.cx||[],F=V.cxf,dn=c=>(p.cd||{})[c.id];
+  const cards=L.map(c=>`<div class="cxc ${dn(c)?'dn':(p.cp||{})[c.id]?'pt':''}"><button class="cxo" data-cx="${c.id}"><span class="cxt">${c.imgs&&c.imgs[0]?`<img src="${c.imgs[0]}" alt="">`:'📝'}</span><b>${esc(c.title||'Моя вправа')}</b><small>${dn(c)?'✓ виконано':(p.cp||{})[c.id]?'🔁 повторити':'нова ⭐'}</small></button><button class="cxx" data-cxd="${c.id}" title="Видалити вправу" aria-label="Видалити">🗑</button></div>`).join('');
+  const form=F?`<div class="cxm" id="cxm"><div class="cxmc"><h3 style="font-size:18px;margin-bottom:12px">📸 Нова вправа для «${esc(D.name)}»</h3><div class="cxf"><label class="cxl">Назва (необов’язково)<input id="cxn" maxlength="60" placeholder="Напр.: Вправа з уроку 12 грудня" value="${esc(F.t)}"></label>
+   <div class="cxd" id="cxdrop" tabindex="0"><div style="font-size:34px">📸</div><div><b>Встав скріншот: Ctrl+V</b><br><span class="mut">або перетягни сюди, або</span> <label class="btn l cxpick">🖼 Обрати фото<input id="cxfile" type="file" accept="image/*" multiple hidden></label></div></div>
+   ${F.imgs.length?`<div class="cxp">${F.imgs.map((u,i)=>`<span class="cxpv"><img src="${u}" alt=""><button data-cxr="${i}" aria-label="Прибрати">✕</button></span>`).join('')}</div>`:''}
+   <label class="cxl">Текст умови (за бажанням)<textarea id="cxtx" rows="3" placeholder="Можна просто написати завдання тут">${esc(F.x)}</textarea></label>
+   <div class="row"><button class="btn" id="cxs">💾 Зберегти вправу</button><button class="btn l" id="cxc">Скасувати</button></div></div></div></div>`:'';const addb=`<div class="row"><button class="btn" id="cxa">➕ Додати свою вправу</button></div>`;
+  return`<div class="panel cxs"><h3 style="font-size:16px">➕ Свої вправи для «${esc(D.name)}»${L.length?` · виконано ${L.filter(dn).length} з ${L.length}`:''}</h3><p class="mut" style="margin:6px 0 12px">Кинь скріншот або фото вправи — вона з’явиться тут і лише в цього учня. Її можна розв’язувати так само, як і підручникові.</p>${L.length?`<div class="cxg">${cards}</div>`:''}${addb}</div>${form}`}
+function cxBind(k){
+  const openF=()=>{V.cxf={t:'',x:'',imgs:[]};render();const e=$('#cxn');if(e)e.focus()};if($('#cxa'))$('#cxa').onclick=openF;if($('#cxt'))$('#cxt').onclick=openF;
+  document.querySelectorAll('[data-cx]').forEach(b=>b.onclick=()=>beginC(k,b.dataset.cx));
+  document.querySelectorAll('[data-cxd]').forEach(b=>b.onclick=()=>{if(!confirm('Видалити цю вправу?'))return;const x=tw(k);x.cx=(x.cx||[]).filter(c=>c.id!=b.dataset.cxd);persist();render()});
+  const F=V.cxf;if(!F)return;
+  $('#cxm').onclick=e=>{if(e.target.id=='cxm'){V.cxf=null;render()}};
+  const add=fs=>[...fs].filter(f=>/^image\//.test(f.type)).slice(0,6-F.imgs.length).forEach(f=>cxImg(f,u=>{if(F.imgs.length<6){F.imgs.push(u);render()}}));
+  $('#cxn').oninput=e=>{F.t=e.target.value};$('#cxtx').oninput=e=>{F.x=e.target.value};
+  $('#cxfile').onchange=e=>add(e.target.files);
+  const dz=$('#cxdrop');dz.ondragover=e=>e.preventDefault();dz.ondrop=e=>{e.preventDefault();add(e.dataTransfer.files)};
+  document.onpaste=e=>{if(!V.cxf)return;const fs=[...((e.clipboardData&&e.clipboardData.files)||[])];if(fs.length){e.preventDefault();add(fs)}};
+  document.querySelectorAll('[data-cxr]').forEach(b=>b.onclick=()=>{F.imgs.splice(+b.dataset.cxr,1);render()});
+  $('#cxc').onclick=()=>{V.cxf=null;render()};
+  $('#cxs').onclick=()=>{if(!F.imgs.length&&!F.x.trim()){toast('Додай скріншот або текст вправи');return}const x=tw(k);x.cx=x.cx||[];x.cx.push({id:'c'+Date.now(),title:F.t.trim(),txt:F.x.trim(),imgs:F.imgs.slice(),t:Date.now()});persist();V.cxf=null;toast('✅ Вправу додано');render()}}
+function beginC(k,cid){const c=(tp(k).cx||[]).find(c=>c.id==cid);if(!c)return;
+  const t={n:0,q:`${c.title?`<b>${esc(c.title)}</b><br>`:''}${c.txt?`<span class="cxtxt">${esc(c.txt).replace(/\n/g,'<br>')}</span>`:''}${(c.imgs||[]).map(u=>`<img class="cxi" src="${u}" alt="Умова вправи" title="Натисни, щоб збільшити">`).join('')}`,items:[],_c:cid,_id:cid,_i:null};
+  SS={k,mode:'cx',vi:0,tasks:[t],i:0,ok:0,sk:0,rm:0,st:'ask',tab:'nb',fox:pick(FOX),fin:0,rs:[],pt:0,t0:Date.now()};NB.s=[];V={v:'prac',k};tmReset();render()}
+addEventListener('keydown',e=>{if(e.key=='Escape'&&V&&V.cxf){V.cxf=null;render()}});
+document.addEventListener('click',e=>{const i=e.target.closest&&e.target.closest('.cxi');if(!i)return;const o=document.createElement('div');o.className='lbx';o.innerHTML=`<img src="${i.src}" alt="">`;o.onclick=()=>o.remove();document.body.appendChild(o)});
 (async()=>{const n=ls.get('matsvit:cur');n?login(n):loginView()})();
 </script>
 </body>
